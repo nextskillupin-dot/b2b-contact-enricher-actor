@@ -5,6 +5,28 @@
   "description": "Give company websites, get the business emails, phone-less contact data and named decision-makers the company itself published, plus an MX check. No guessed emails, no LinkedIn scraping.",
   "version": "0.1",
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "dockerfile": "../Dockerfile",
-  "storages": { "dataset": { "actorSpecification": 1, "views": { "overview": { "title": "Enriched companies", "transformation": { "fields": ["domain", "emails", "people", "mx", "confidence"] }, "display": { "component": "table" } } } } }
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Enriched companies",
+          "transformation": {
+            "fields": [
+              "domain",
+              "emails",
+              "people",
+              "mx",
+              "confidence"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
 }
