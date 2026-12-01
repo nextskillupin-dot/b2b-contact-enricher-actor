@@ -1,0 +1,7 @@
+{
+  "company-enriched": {
+    "eventTitle": "Company enriched",
+    "eventDescription": "Charged once per company where at least one published email or named decision-maker was found.",
+    "eventPriceUsd": 0.01
+  }
+}
