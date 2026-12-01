@@ -1,0 +1,10 @@
+{
+  "title": "Enricher input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": { "title": "Company websites", "type": "array", "description": "Website URLs or domains, e.g. https://example.com", "editor": "stringList" },
+    "maxCompanies": { "title": "Max companies", "type": "integer", "default": 100, "minimum": 1, "maximum": 1000 }
+  },
+  "required": ["companies"]
+}
