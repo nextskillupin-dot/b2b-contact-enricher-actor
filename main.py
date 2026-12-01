@@ -24,3 +24,7 @@ async def main() -> None:
             await Actor.push_data(res)
             if res["emails"] or res["people"]:
                 await Actor.charge(event_name="company-enriched")  # charged only when something was actually found
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
