@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Enriched companies",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
